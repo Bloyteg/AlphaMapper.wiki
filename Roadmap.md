@@ -1,6 +1,6 @@
 # Roadmap
 
-Work Item                                     | Status  | Issue
+Module                                        | Status  | Issue
 ----------------------------------------------|---------|------------------
 [[Renderer|Renderer]]                         | Pending | [#1](../issues/1)
 [[Render Coordinator|RenderCoordinator]]      | Pending | [#2](../issues/2)
