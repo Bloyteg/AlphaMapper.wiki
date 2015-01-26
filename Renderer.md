@@ -9,6 +9,12 @@ The AlphaMapper Renderer is a process that takes in a work unit and produces a r
 
 **TODO:** Write about the shader and material system.
 
+```hlsl
+struct VS_Input {
+
+}
+``
+
 ## Work Units
 
 **TODO:** Write about work units.
