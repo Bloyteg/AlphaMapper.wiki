@@ -13,7 +13,7 @@ The AlphaMapper Renderer is a process that takes in a work unit and produces a r
 struct VS_Input {
 
 }
-``
+```
 
 ## Work Units
 
