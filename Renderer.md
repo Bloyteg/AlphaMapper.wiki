@@ -32,13 +32,13 @@ struct VS_Input {
 
 `materialData` packs information about the properties of a material.
 * textureMode : bits 0-1
-** 0 is no texture, 1 is texture, 2 is texture and mask
+    * 0 is no texture, 1 is texture, 2 is texture and mask
 * blendColor : bit 2
-** Determines if the texture color should be blended with the surface color
+    * Determines if the texture color should be blended with the surface color
 * textureSampler : bits 3-4
-** 0 is wrap, 1 is mirror, 2 is clamp
+    * 0 is wrap, 1 is mirror, 2 is clamp
 * shadingMode : bits 5
-** 0 is smooth, 1 is flat shading
+    * 0 is smooth, 1 is flat shading
 
 ## Work Units
 
